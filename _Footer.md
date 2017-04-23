@@ -1,1 +1,1 @@
-hello hello
+<insert footer message here>
